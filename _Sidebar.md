@@ -1,0 +1,1 @@
+Arduonomous is an open source community based project. The goal is create a program capable of running a range of autonomous and semi-autonomous vehicles, from cars and potentially even rockets, to kitset rovers running Arduino Nanos. And to make it 100% free, easy to understand, easy to implement, and rich in features. And we want you to be a part of this!
