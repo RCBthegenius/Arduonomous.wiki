@@ -1,0 +1,3 @@
+# Ardu Rover
+
+Ardu Rover was what started Arduonomous. It was developed by Reuben Buckley for a high school digital project. The goal was to read data from a soil moisture sensor based out in a field, autonomously, with the use of a rover. The project sparked an interest in programming and autonomous vehicles, and that's when Reuben decided that he wanted to share this with more people and collaborate with others on projects like this, so he started Arduonomous.
